@@ -1,0 +1,104 @@
+{
+  "total_tests": 16,
+  "passed_tests": 16,
+  "failed_tests": 0,
+  "success_rate": "100.0%",
+  "test_results": [
+    {
+      "test": "API Root Endpoint",
+      "success": true,
+      "details": "Status: 200, Response: {'message': 'Dark Jokes API'}",
+      "timestamp": "2026-01-03T15:03:06.357872"
+    },
+    {
+      "test": "Generate Joke (general)",
+      "success": true,
+      "details": "Status: 200, Category: general, Joke length: 153 chars",
+      "timestamp": "2026-01-03T15:03:07.709145"
+    },
+    {
+      "test": "Category Validation (general)",
+      "success": true,
+      "details": "Category matches",
+      "timestamp": "2026-01-03T15:03:07.709851"
+    },
+    {
+      "test": "Generate Joke (death)",
+      "success": true,
+      "details": "Status: 200, Category: death, Joke length: 197 chars",
+      "timestamp": "2026-01-03T15:03:08.970195"
+    },
+    {
+      "test": "Category Validation (death)",
+      "success": true,
+      "details": "Category matches",
+      "timestamp": "2026-01-03T15:03:08.970892"
+    },
+    {
+      "test": "Generate Joke (existential)",
+      "success": true,
+      "details": "Status: 200, Category: existential, Joke length: 187 chars",
+      "timestamp": "2026-01-03T15:03:10.454777"
+    },
+    {
+      "test": "Category Validation (existential)",
+      "success": true,
+      "details": "Category matches",
+      "timestamp": "2026-01-03T15:03:10.455493"
+    },
+    {
+      "test": "Generate Joke (society)",
+      "success": true,
+      "details": "Status: 200, Category: society, Joke length: 243 chars",
+      "timestamp": "2026-01-03T15:03:12.394616"
+    },
+    {
+      "test": "Category Validation (society)",
+      "success": true,
+      "details": "Category matches",
+      "timestamp": "2026-01-03T15:03:12.395352"
+    },
+    {
+      "test": "Generate Joke (relationships)",
+      "success": true,
+      "details": "Status: 200, Category: relationships, Joke length: 203 chars",
+      "timestamp": "2026-01-03T15:03:13.919925"
+    },
+    {
+      "test": "Category Validation (relationships)",
+      "success": true,
+      "details": "Category matches",
+      "timestamp": "2026-01-03T15:03:13.920615"
+    },
+    {
+      "test": "Generate Joke (general)",
+      "success": true,
+      "details": "Status: 200, Category: general, Joke length: 152 chars",
+      "timestamp": "2026-01-03T15:03:15.068170"
+    },
+    {
+      "test": "Get All Jokes",
+      "success": true,
+      "details": "Status: 200, Count: 11 jokes",
+      "timestamp": "2026-01-03T15:03:15.108123"
+    },
+    {
+      "test": "Get Favorite Jokes",
+      "success": true,
+      "details": "Status: 200, Favorites count: 1",
+      "timestamp": "2026-01-03T15:03:15.146719"
+    },
+    {
+      "test": "Toggle Favorite",
+      "success": true,
+      "details": "Status: 200, Joke ID: 136836c3-12ad-4ca4-9187-3d5250dbff53, New favorite status: True",
+      "timestamp": "2026-01-03T15:03:15.189620"
+    },
+    {
+      "test": "Toggle Favorite",
+      "success": true,
+      "details": "Status: 200, Joke ID: 136836c3-12ad-4ca4-9187-3d5250dbff53, New favorite status: False",
+      "timestamp": "2026-01-03T15:03:15.229499"
+    }
+  ]
+}
