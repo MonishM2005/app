@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "vibe": "Electric Brutalism",
+    "core_philosophy": "Raw, Unfiltered, High-Voltage. No soft gradients, no rounded corners, no polite UI."
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Unbounded",
+        "url": "https://fonts.googleapis.com/css2?family=Unbounded:wght@200;400;700;900&display=swap",
+        "usage": "Headings, Hero Text, Big Numbers",
+        "fallback": "sans-serif"
+      },
+      {
+        "family": "Space Mono",
+        "url": "https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap",
+        "usage": "Body, UI Elements, Buttons, Joke Text",
+        "fallback": "monospace"
+      }
+    ],
+    "rules": {
+      "headings": "Uppercase, tracking-tighter, leading-none. Use font-black for impact.",
+      "body": "Monospace, readable size (16px+). High contrast.",
+      "joke_text": "Large (text-2xl or text-3xl), centered or justified, high contrast."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "foreground": "#EDEDED",
+      "primary": "#CCFF00",
+      "primary_foreground": "#000000",
+      "secondary": "#FF0099",
+      "secondary_foreground": "#FFFFFF",
+      "accent": "#00FFFF",
+      "accent_foreground": "#000000",
+      "card": "#0A0A0A",
+      "card_foreground": "#EDEDED",
+      "border": "#262626",
+      "input": "#171717",
+      "ring": "#CCFF00",
+      "destructive": "#FF3333"
+    },
+    "usage": {
+      "primary": "Main CTAs (Generate Button), Active States, Highlights",
+      "secondary": "Favorites, 'Love' interactions",
+      "accent": "Glitch effects, borders, decorative elements",
+      "background": "Global background. NEVER use pure black #000000, use #050505."
+    }
+  },
+  "visual_enhancers": {
+    "radius": "0px",
+    "shadows": {
+      "default": "4px 4px 0px 0px #262626",
+      "hover": "6px 6px 0px 0px #CCFF00",
+      "active": "2px 2px 0px 0px #CCFF00"
+    },
+    "borders": "1px solid #262626. On hover/active: 1px solid #CCFF00.",
+    "textures": "Use subtle noise/grain overlay on the background to kill the digital flatness."
+  },
+  "layout": {
+    "grid_system": "The Tetris Grid",
+    "container_padding": "p-6 md:p-12 lg:p-24",
+    "spacing_scale": "Generous. Use gap-8 or gap-12 between major sections.",
+    "rules": [
+      "Avoid symmetry. If the text is on the left, put a massive visual on the right.",
+      "Use 'bento' style grids for the category selector.",
+      "The Joke Display must be the 'Hero' element - massive and central."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp edges (rounded-none). Uppercase text. Hard shadow (box-shadow).",
+      "hover": "Translate -2px -2px, shadow grows. Text color changes to black, bg to primary."
+    },
+    "cards": {
+      "style": "Terminal window aesthetic. Dark bg (#0A0A0A), 1px border (#333).",
+      "header": "Optional 'terminal header' with fake window controls (red/yellow/green dots or ASCII icons)."
+    },
+    "inputs": {
+      "style": "Flat, no radius, bottom border only OR full box with hard border.",
+      "focus": "Ring is a hard 2px solid line in Primary color (#CCFF00)."
+    },
+    "toast": {
+      "library": "sonner",
+      "style": "Brutalist. Black bg, white text, sharp neon border."
+    }
+  },
+  "motion": {
+    "vibe": "Glitch, Snap, Instant.",
+    "transitions": "duration-100 ease-out (Fast). No slow fades.",
+    "hover_effects": "Hard color swaps. No opacity fades.",
+    "loading": "Blinking cursor (terminal style) or Glitch text effect."
+  },
+  "image_urls": {
+    "background_textures": [
+      "https://images.pexels.com/photos/31207761/pexels-photo-31207761.jpeg",
+      "https://images.pexels.com/photos/2156881/pexels-photo-2156881.jpeg"
+    ],
+    "mood_images": [
+      "https://images.pexels.com/photos/7821009/pexels-photo-7821009.jpeg",
+      "https://images.pexels.com/photos/11705955/pexels-photo-11705955.jpeg"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts links to the <head> of public/index.html immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js to use the 'Unbounded' and 'Space Mono' fonts and the custom color palette. Set borderRadius to '0px'.",
+    "3. GLOBAL CSS: Update index.css to set the root variables for the dark theme. Ensure 'body' has the noise texture if possible (using a pseudo-element).",
+    "4. SHADCN OVERRIDES: You have the components in src/components/ui. You MUST customize them. Remove 'rounded-md' classes. Add 'border-2' where appropriate.",
+    "5. JOKE GENERATOR: The main interaction is the 'Generate' button. Make it HUGE. The joke text should be the star of the show.",
+    "6. DARK MODE: The app is ALWAYS in dark mode. Do not implement a light mode toggle unless absolutely necessary (and if you do, make it 'inverted' brutalist).",
+    "7. DATA-TESTID: Add data-testid to the Generate button ('generate-btn'), Category selector ('category-select'), and Share button ('share-btn')."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid colors or noise textures.",
+    "Do not use 'Inter' font.",
+    "Do not use rounded corners > 2px.",
+    "Always use 'sonner' for toasts.",
+    "Make it weird. Make it bold."
+  ]
+}
